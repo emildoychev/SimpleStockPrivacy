@@ -1,0 +1,32 @@
+/* The app's dark green and highlight, light and dark (Easy Stock's AppThemes). */
+:root {
+  --bg: #edf2ee;
+  --text: #0b140d;
+  --muted: #4a574d;
+  --link: #a8261f;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b140d;
+    --text: #e6ece7;
+    --muted: #9aa79d;
+    --link: #f08a84;
+  }
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+h1 { font-size: 1.8em; margin: 0.4em 0 0.2em; }
+h2 { font-size: 1.2em; margin-top: 1.8em; }
+a { color: var(--link); }
+.meta, .nav { color: var(--muted); font-size: 0.9em; }
+li { margin: 0.4em 0; }
